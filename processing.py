@@ -970,8 +970,8 @@ df_participants_count_by_img = pd.pivot_table(df_participants, values=['XP1', 'X
 df_participants_count_by_img.columns = [f'{x}_participants' for x in df_participants_count_by_img.columns]
 df_global_agreement = pd.merge(df_global_agreement, df_participants_count_by_img, on='image', how='inner')
 df_global_agreement = df_global_agreement[df_global_agreement.cluster != -1]
-nb_participants_XP1 = len(df_participants[(df_participants.image == img_nb) & (df_participants.XP1 == 1)])
-nb_participants_XP2 = len(df_participants[(df_participants.image == img_nb) & (df_participants.XP2 == 1)])
+nb_participants_XP1 = len(participants_XP1)
+nb_participants_XP2 = len(participants_XP2)
 df_global_agreement = df_global_agreement[(df_global_agreement.XP1 <= nb_participants_XP1) & (df_global_agreement.XP2 <= nb_participants_XP2)].reset_index(drop=True)
 df_global_agreement['%_agreement_XP1'] = [vote / total for vote, total in zip(df_global_agreement.XP1, df_global_agreement.XP1_participants)]
 df_global_agreement['%_agreement_XP2'] = [vote / total for vote, total in zip(df_global_agreement.XP2, df_global_agreement.XP2_participants)]
