@@ -1,13 +1,10 @@
 
 """
-Experts annotation experiment analysis
-
-Runs the whole analysis of the expert annotations, from the raw Fiji point files to the agreement figures and statistics.
-Run from the repository root:  python processing.py   (the cells can also be run one by one: `# %%` markers)
+Runs the whole processing and analysis of the expert annotations, from the raw CSV point files to the agreement figures and statistics.
+Run from the repository root:  python processing.py   (cells can also be run one by one: `# %%` markers)
 
 Inputs (see README.md):
-
-data/images/<ImageID>.tif                        3D stacks (plus 1 white rectangle for some images)
+data/images/<ImageID>.tif                        3D stacks (plus 1 white rectangle Area of Interest for some images)
 data/csv/images_metadata.csv                     one row per image (slices to keep, crop rectangle, slice order in experiment 1, ...)
 data/labels/experiment_<1|2>/raw_labels/<Participant>_<ImageID>.csv
                                                  Fiji multi-point exports (columns: ' ', X, Y, Slice or Ch), 1 file per participant and image
@@ -19,7 +16,6 @@ labels/experiment_<1|2>/usable_labels/           cleaned labels (nuclei inside t
 labels/*/clustered_labels/                       HDBSCAN clusters (3D nuclei) of each image, then slice categories
 plots/                                           nuclei counts, 2D / 3D cluster views, agreement by category, with statistics (.txt)
 
-The code is in the nuclei_variability package; this script only chains the steps.
 """
 import os
 import pandas as pd

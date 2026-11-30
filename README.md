@@ -63,9 +63,8 @@ We asked biologists from our lab to click on nuclei, and then checked whether th
 │   ├── plotting/              #   all figures
 │   ├── data_io.py, config.py  #   file helpers, colours and experiment names
 ├── protocol.md                # instructions given to the participants
-├── docs/images/               # figures used in this README
 ├── requirements.txt
-└── data/                      # not versioned (see below)
+└── data/                      # see below
 ```
 
 **Data to provide in `data/`**
@@ -104,7 +103,7 @@ Figures are saved as `.png`, `.svg` and (interactive) `.html`.
   <img src="docs/images/clusters-3d-example.png" alt="3D scatter plot (X, Y, slice) of the clicks of all participants on image 16 in experiment 1, coloured by cluster; the clicks of cluster 8 are shown in each slice above the plot." width="70%">
 </p>
 
-<sub>Image 16, experiment 1: clicks of all participants in 3D (X, Y, slice), coloured by HDBSCAN cluster. One cluster = one nucleus, `-1` = outlier clicks not assigned to any nucleus. Cluster 8 is shown slice by slice at the top.</sub>
+<sub>Image 16, experiment 1: clicks of all participants in 3D (X, Y, slice), coloured by HDBSCAN cluster. One cluster = one nucleus, `-1` = outlier clicks not assigned to any nucleus.</sub>
 
 The figures in `docs/images/` are annotated versions (arrows, zooms, layout) of the plots that `processing.py` writes to `data/plots/`.
 
