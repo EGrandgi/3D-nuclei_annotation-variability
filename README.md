@@ -33,8 +33,8 @@ We asked biologists from our lab to click on nuclei, and then checked whether th
 </p>
 
 * **Impact of brightness & spatial position:**
-  * **Bright nuclei** achieved high consensus (~95% agreement) under both conditions.
-  * 3D context provided the largest boost in agreement for **dark/faint nuclei** (rising from **51.7% to 62.7%**) and **border slices** at the edges of image stacks (rising from **59.7% to 69.1%**).
+  * **Bright nuclei** achieved high consensus under both conditions.
+  * 3D context provided the largest rise in agreement for **dark/faint nuclei** and **border slices**.
 
 <p align="center">
   <img src="docs/images/agreement-by-brightness.png" alt="Bar plot of the % of agreement between annotators for dark, intermediate and bright slices, in experiment 1 and experiment 2." width="48%">
@@ -105,10 +105,8 @@ Figures are saved as `.png`, `.svg` and (interactive) `.html`.
 
 <sub>Image 16, experiment 1: clicks of all participants in 3D (X, Y, slice), coloured by HDBSCAN cluster. One cluster = one nucleus, `-1` = outlier clicks not assigned to any nucleus.</sub>
 
-The figures in `docs/images/` are annotated versions (arrows, zooms, layout) of the plots that `processing.py` writes to `data/plots/`.
-
 ### 💻 Environment
-Python 3.13. Main packages: pandas, numpy, scipy, scikit-image, pillow, hdbscan, plotly and kaleido (static image export). The exact versions used are in `requirements.txt`.
+Python 3.13. Main packages: pandas, numpy, scipy, scikit-image, pillow, hdbscan, plotly and kaleido. The exact versions used are in `requirements.txt`.
 
 ### 📝 Citation
 If you use this code or data, please consider citing:
