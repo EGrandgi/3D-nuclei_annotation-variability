@@ -1,4 +1,4 @@
-/.vens
+/.venv
 /raw
 /data
-/__pycache__
+__pycache__/

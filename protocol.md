@@ -1,9 +1,8 @@
-# SETTING UP THE EXPERIMENT
-- Prepare a dedicated computer with Fiji
-- Put all images in .tiff format in a folder named "images"
-
----
 # PROTOCOL SHEET FOR PARTICIPANTS
+
+<p align="center">
+  <img src="docs/images/protocol.png" alt="Design of the two experiments: participants annotate nuclei with the Fiji multi-point tool; in experiment 1 the slices are randomised and scrolling is not allowed, in experiment 2 the slices are in sequential order and scrolling is allowed; each annotation is saved as one CSV file per image and participant." width="75%">
+</p>
 
 - Please use the shared computer, along with its monitor and mouse, which have been provided for this purpose.
 - Record the time spent on each image.

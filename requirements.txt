@@ -1,0 +1,9 @@
+# Versions the analysis was run and verified with (Python 3.13)
+pandas==3.1.1
+numpy==2.5.5
+scipy==1.18.1
+scikit-image==0.26.0
+pillow==13.0.0
+hdbscan==0.8.44
+plotly==7.2.0
+kaleido==1.5.2
