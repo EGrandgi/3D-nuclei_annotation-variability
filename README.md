@@ -29,7 +29,7 @@ We asked biologists from our lab to click on nuclei, and then checked whether th
 * **Reduction in variability:** access to 3D scrolling in Experiment 2 significantly **reduced inter-expert disagreement** across all images (lowering the coefficient of variation in total annotation counts per image).
 
 <p align="center">
-  <img src="docs/images/cv-per-image.png" alt="Bar plot of the coefficient of variation (%) of the number of annotated nuclei for each image, for experiment 1 (orange) and experiment 2 (blue)." width="85%">
+  <img src="docs/images/cv-per-image.png" alt="Bar plot of the coefficient of variation (%) of the number of annotated nuclei for each image, for Experiment 1 and Experiment 2." width="85%">
 </p>
 
 * **Impact of brightness & spatial position:**
@@ -37,11 +37,11 @@ We asked biologists from our lab to click on nuclei, and then checked whether th
   * 3D context provided the largest rise in agreement for **dark/faint nuclei** and **border slices**.
 
 <p align="center">
-  <img src="docs/images/agreement-by-brightness.png" alt="Bar plot of the % of agreement between annotators for dark, intermediate and bright slices, in experiment 1 and experiment 2." width="48%">
-  <img src="docs/images/agreement-by-position.png" alt="Bar plot of the % of agreement between annotators for middle and border slices, in experiment 1 and experiment 2." width="48%">
+  <img src="docs/images/agreement-by-brightness.png" alt="Bar plot of the % of agreement between annotators for dark, intermediate and bright slices, in Experiment 1 and Experiment 2." width="48%">
+  <img src="docs/images/agreement-by-position.png" alt="Bar plot of the % of agreement between annotators for middle and border slices, in Experiment 1 and Experiment 2." width="48%">
 </p>
 
-<sub>Mean % of agreement per nucleus slice, by slice brightness (left) and slice position (right). Error bars: SEM; *** : p ≤ 0.001 (Kruskal-Wallis test, experiment 1 vs. experiment 2).</sub>
+<sub>Mean % of agreement per nucleus slice, by slice brightness (left) and slice position (right). Error bars: SEM; *** : p ≤ 0.001 (Kruskal-Wallis test, Experiment 1 vs. Experiment 2).</sub>
 
 * **Motivation for image simulation:** our experiment demonstrated that manual "ground truth" is inherently subjective. This finding directly motivated the creation of the procedural [NucGen3D simulator](https://github.com/mathieuserr/nucgen3D/tree/main) to generate consistent, unbiased annotated training images for **3D nuclei segmentation models**.
 
@@ -53,7 +53,6 @@ We asked biologists from our lab to click on nuclei, and then checked whether th
 ```
 .
 ├── processing.py              # runs the whole analysis, step by step (`# %%` cells)
-├── processing.ipynb           # original notebook version
 ├── nuclei_variability/        # the analysis code
 │   ├── labels.py              #   raw Fiji files -> cleaned labels and nucleus counts
 │   ├── clustering.py          #   3D HDBSCAN clustering of the clicks, outlier handling
@@ -100,10 +99,10 @@ Figures are saved as `.png`, `.svg` and (interactive) `.html`.
 **Clustering example**
 
 <p align="center">
-  <img src="docs/images/clusters-3d-example.png" alt="3D scatter plot (X, Y, slice) of the clicks of all participants on image 16 in experiment 1, coloured by cluster; the clicks of cluster 8 are shown in each slice above the plot." width="70%">
+  <img src="docs/images/clusters-3d-example.png" alt="3D scatter plot (X, Y, slice) of the clicks of all participants on image 16 in Experiment 1, coloured by cluster." width="70%">
 </p>
 
-<sub>Image 16, experiment 1: clicks of all participants in 3D (X, Y, slice), coloured by HDBSCAN cluster. One cluster = one nucleus, `-1` = outlier clicks not assigned to any nucleus.</sub>
+<sub>Image 16, Experiment 1: clicks of all participants in 3D (X, Y, slice), coloured by HDBSCAN cluster. One cluster = one nucleus, `-1` = outlier clicks not assigned to any nucleus.</sub>
 
 ### 💻 Environment
 Python 3.13. Main packages: pandas, numpy, scipy, scikit-image, pillow, hdbscan, plotly and kaleido. The exact versions used are in `requirements.txt`.
