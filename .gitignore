@@ -1,7 +1,4 @@
 /.venv
 /raw
-# /data
-/data/csv
-/data/labels
 /data/plots
 __pycache__/
